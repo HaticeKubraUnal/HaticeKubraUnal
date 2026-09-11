@@ -1,20 +1,22 @@
-### Hi there, I'm Hatice Kübra Ünal 👋
+Hi there, I'm Hatice Kübra Ünal 👋
 
 I am a 4th-year Computer Engineering student at Sivas Cumhuriyet University. I am passionate about blending mathematical foundations with practical software engineering, particularly in the fields of Artificial Intelligence, Game Theory, and Optimization.
 
-#### 🎯 Current Focus & Projects
+🎯 **Current Focus & Active Projects**
 
-* **Backend Engineering Internship:** Currently completing an internship at **Beyond Technologies** as a Backend Developer. I am gaining hands-on experience in building scalable architectures, designing REST APIs, and working with modern industry standards including Node.js, Python...
-* **Graduation Research (Ongoing):** Developing a **Game Theory-based Task Allocation Simulation for UAV Swarms (Multi-Agent Systems)**. Instead of relying on centralized control, I am designing the mathematical engine and backend logic that allows multiple autonomous agents to make optimal, decentralized decisions using mathematical models and payoff matrices.
+I am currently engineering advanced systems focused on autonomous agents and modern backend architectures:
 
-#### 🌍 Academic & Career Goals
+* **UAV Swarm Simulation Platform (C2 System):** Developing a decoupled microservices architecture utilizing FastAPI, Redis, and PostgreSQL. The platform features real-time telemetry via WebSockets and custom vector-based autonomous navigation algorithms for multi-agent systems.
+* **Game Theory-based Task Allocation Engine:** Designing the mathematical core and backend logic for UAV swarms. Instead of relying on centralized control, this project enables multiple autonomous agents to make optimal, decentralized decisions dynamically using mathematical models and payoff matrices.
+
+🌍 **Academic & Career Goals**
 
 I am actively preparing to pursue a Master's degree, exploring opportunities both domestically and internationally to conduct advanced research. My ultimate professional goal is to bring my theoretical background in machine learning, algorithmic design, and optimization into the defense and deep-tech industries, creating autonomous systems and real-world AI solutions.
 
-#### 🚀 Technical Expertise
+🚀 **Technical Expertise**
 
-* **Languages:** Python, Java, JavaScript, HTML, CSS
+* **Languages:** Python, Java, JavaScript, SQL
 * **AI & Mathematical Modeling:** PyTorch, OpenCV, NumPy, SciPy, Pandas, Scikit-Learn
-* **Backend & Tools:** Node.js, Express.js, Git, MySQL, Microsoft SQL Server
+* **Backend & DevOps:** FastAPI, Node.js, Express.js, PostgreSQL, Redis, Docker, Git
 
- **Core Areas:** Artificial Intelligence, Game Theory, Multi-Agent Systems, Meta-Heuristic Optimization, Computer Vision, Backend Architecture
+**Core Areas:** Artificial Intelligence, Game Theory, Multi-Agent Systems, Meta-Heuristic Optimization, Computer Vision
