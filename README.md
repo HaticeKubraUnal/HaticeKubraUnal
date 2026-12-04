@@ -1,6 +1,6 @@
 Hi there, I'm Hatice Kübra Ünal 👋
 
-I am a 4th-year Computer Engineering student at Sivas Cumhuriyet University. I am passionate about blending mathematical foundations with practical software engineering, particularly in the fields of Artificial Intelligence, Game Theory, and Optimization.
+I am a 4th-year Computer Engineering student at Sivas Cumhuriyet University. I am passionate about blending mathematical foundations with practical software engineering, particularly in the fields of Machine Learning, Game Theory, and Optimization.
 
 🎯 **Current Focus & Active Projects**
 
